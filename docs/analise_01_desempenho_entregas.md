@@ -38,13 +38,13 @@ Registros sem datas necessárias para determinado indicador não entram no respe
 | Entregas no prazo | 88.644 |
 | Entregas atrasadas | 7.826 |
 | Pontualidade | 91,89% |
-| Tempo médio entre compra e entrega | 12,54 dias |
+| Tempo médio entre compra e entrega | 12,56 dias |
 
 ### Interpretação
 
 A operação apresentou pontualidade geral de **91,89%**, considerando os 96.470 pedidos com datas válidas para comparação. Isso significa que aproximadamente 8,11% dessas entregas ocorreram depois da data estimada.
 
-O tempo médio entre a compra e a entrega foi de **12,54 dias**.
+O tempo médio entre a compra e a entrega foi de **12,56 dias**.
 
 Há uma diferença de oito registros entre o total de pedidos entregues e aqueles com datas válidas para medir pontualidade. Esses registros não devem ser classificados como pontuais ou atrasados sem as datas necessárias.
 
@@ -98,7 +98,7 @@ A série sugere oscilações importantes na pontualidade, especialmente entre no
 
 ## 7. Conclusão
 
-Os resultados mostram uma pontualidade geral elevada, de 91,89%, mas a evolução mensal revela períodos de deterioração expressiva, com destaque para março de 2018. O tempo médio geral foi de 12,54 dias.
+Os resultados mostram uma pontualidade geral elevada, de 91,89%, mas a evolução mensal revela períodos de deterioração expressiva, com destaque para março de 2018. O tempo médio geral foi de 12,56 dias.
 
 Esses indicadores formam a linha de base da análise logística. As próximas etapas devem aprofundar os custos de frete e as diferenças entre regiões, para investigar fatores que possam estar associados ao desempenho das entregas.
 
